@@ -4,6 +4,8 @@
   <ul style="padding-left: 20px; margin-top: 5px; list-style-type: disc;">
 
 
+<li style="margin-bottom: 12px;"> <i>2026.12</i>: Featured in People's Daily Overseas Edition's "People's Family Letters" column. <a href="https://paper.people.com.cn/rmrbhwb/pc/content/202612/02/content_30194242.html" target="_blank"><b>人民日版</b></a> </li>
+
 <li style="margin-bottom: 12px;">
     <i>2026.09</i>: Thanks to MONGABAY News for the short interview with Nick Ruggia, and for recommending our research to society. 
     <a href="https://news.mongabay.com/2026/09/rooftop-rainwater-sprinkler-systems-could-help-cool-warming-cities-study-says//" target="_blank"><b>Rooftop rainwater sprinkler systems could help cool warming cities, study says</b></a>
